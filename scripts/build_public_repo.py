@@ -75,7 +75,7 @@ for src, dst in [("labels/pool_v3/labels.csv", "pool_conversation_labels.csv"),
 
 # README from the findings, LICENSE, project files.
 readme = open("notes/wildchat-4.8m-cleaning-findings.md", encoding="utf-8").read()
-readme = readme.replace("Code and labels: the `wildchat-personas` repository (link to come).",
+readme = readme.replace("Code and labels: [github.com/gentschev/wildchat-personas](https://github.com/gentschev/wildchat-personas).",
                         "This repository holds the code and labels.")
 open(os.path.join(OUT, "README.md"), "w", encoding="utf-8").write(readme)
 open(os.path.join(OUT, "LICENSE"), "w").write("""MIT License
