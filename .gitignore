@@ -1,0 +1,7 @@
+data/
+labels/**/batch_*
+labels/**/*.jsonl
+.venv/
+__pycache__/
+.env
+.DS_Store
